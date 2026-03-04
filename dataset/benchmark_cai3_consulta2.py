@@ -12,7 +12,7 @@ from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
 # CONFIG
 # =========================
 CHUNK = 1024 * 1024  # 1 MiB
-OUT_CSV = "resultados_consulta1.csv"
+OUT_CSV = "resultados_consulta2.csv"
 
 # Para CBC+HMAC simulamos Encrypt-then-MAC a nivel de fichero (sin padding oracle en verificación si se hace bien)
 # Nota: aquí NO implementamos CBC real (para eso haría falta modo CBC + padding).

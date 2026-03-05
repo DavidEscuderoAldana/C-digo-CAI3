@@ -1,0 +1,4 @@
+ranking,algoritmo,score_topsis
+1,AES-256-GCM,1.000000
+2,ChaCha20-Poly1305,0.772003
+3,AES-256-CBC+HMAC,0.000000

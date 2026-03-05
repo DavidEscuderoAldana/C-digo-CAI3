@@ -1,0 +1,4 @@
+algoritmo,t_cifrado_ponderado_s,t_descifrado_ponderado_s,t_total_ponderado_s,integridad_tras_descifrado
+AES-256-GCM,0.002761,0.003437,0.006198,OK
+ChaCha20-Poly1305,0.003341,0.003875,0.007216,OK
+AES-256-CBC+HMAC,0.004996,0.005021,0.010017,OK

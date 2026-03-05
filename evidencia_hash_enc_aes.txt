@@ -1,2 +1,0 @@
-﻿CertUtil: -hashfile error del comando: 0x80070002 (WIN32: 2 ERROR_FILE_NOT_FOUND)
-CertUtil: El sistema no puede encontrar el archivo especificado.
